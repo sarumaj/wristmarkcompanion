@@ -9,6 +9,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## 0.6.2 - 2026-11-30
+
+### Dependencies
+
+- update all patch dependencies
+- Gradle 8.14.8 with its distribution's checksum
+
 ## 0.6.1 - 2026-11-23
 
 ### Dependencies
