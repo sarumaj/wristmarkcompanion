@@ -11,6 +11,11 @@
       "description": "The CI image's browsers are those of its Playwright version: the npm package and the image move together",
       "matchPackageNames": ["playwright", "mcr.microsoft.com/playwright"],
       "groupName": "Playwright"
+    },
+    {
+      "description": "The Android Gradle Plugin supports a range of Gradle versions only (AGP 8.13 relies on an internal API Gradle 9.6 removed): the wrapper and the plugin move together",
+      "matchPackageNames": ["gradle", "com.android.tools.build:gradle"],
+      "groupName": "Android build"
     }
   ]
 }
