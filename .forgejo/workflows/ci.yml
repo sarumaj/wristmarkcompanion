@@ -233,7 +233,7 @@ jobs:
     runs-on: docker
     timeout-minutes: 30
     container:
-      image: node:24.22.3-bookworm@sha256:49f7adaf9f1574bc45c20ea317139b39a59d7e758d0e93745e112fd85cb42623
+      image: node:26.14.0-bookworm@sha256:9f86aa4ebc43c4d83c6c53ed61ec5b969a5204c6c59af9ff36a1d566b9b6218f
     env:
       ANDROID_HOME: /root/android-sdk
     steps:
