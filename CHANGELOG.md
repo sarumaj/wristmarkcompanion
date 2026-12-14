@@ -9,6 +9,22 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## 0.6.3 - 2026-12-14
+
+### Fixed
+
+- **android:** use proguard-android-optimize.txt for AGP 9
+- **android:** drop unused capacitor-cordova-android-plugins project
+
+### Dependencies
+
+- update docker.io/library/golang:1.27-alpine docker digest to 116c17d
+- update all patch dependencies
+- update capacitor monorepo to v9
+- update android build to v9
+- pin dependencies
+- update docker.io/library/ubuntu docker tag to v26
+
 ## 0.6.2 - 2026-11-30
 
 ### Dependencies
