@@ -1,6 +1,6 @@
 # The viewer: its static files and the runtime libraries, copied out of
 # node_modules (pinned in package-lock.json), behind nginx. No bundler.
-FROM docker.io/library/node:24.23.0-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 AS libraries
+FROM docker.io/library/node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS libraries
 WORKDIR /viewer
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund

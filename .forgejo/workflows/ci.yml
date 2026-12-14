@@ -18,7 +18,7 @@ jobs:
   checks:
     runs-on: docker
     timeout-minutes: 10
-    container: docker.io/library/node:24.23.0-bookworm@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc
+    container: docker.io/library/node:24.24.0-bookworm@sha256:2eff7bfe375e165896a9398f15ec98647a1882909c9fb31fca16dd3e1dfe3624
     steps:
       # The image has no git-lfs, which the checkout needs for the icons the checks
       # compare (docs/dev/ci.md#binary-files).
@@ -233,7 +233,7 @@ jobs:
     runs-on: docker
     timeout-minutes: 30
     container:
-      image: node:26.14.0-bookworm@sha256:9f86aa4ebc43c4d83c6c53ed61ec5b969a5204c6c59af9ff36a1d566b9b6218f
+      image: node:26.15.0-bookworm@sha256:b355f0cc26c413eda7a4e04be3d14a992b5aa37ee2a5d772f626f01f77c47255
     env:
       ANDROID_HOME: /root/android-sdk
     steps:
