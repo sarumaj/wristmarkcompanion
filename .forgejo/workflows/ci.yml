@@ -1,12 +1,13 @@
 # The checks of every push to main and of every pull request. No artifacts are
-# uploaded. Also of pushes to renovate/all-patch, which Renovate merges without a pull
-# request once these pass (dawid/renovate-config): without them it saw no checks, opened
-# a pull request after a day, and Forgejo merged it at once, with its android job still
-# to fail (Gradle 8.14.7 with the checksum of 8.14.3, #67, 2026-11-22).
+# uploaded. Also of pushes to the branches Renovate merges without a pull request once
+# these pass (dawid/renovate-config): all-patch, and its groups' own branches (renovate.json:
+# Playwright, Android build). A branch without checks is merged at once: Gradle 8.14.7 with
+# the checksum of 8.14.3 (#67, 2026-11-22), and the Playwright image 1.66.1 without its npm
+# package, which broke e2e on main (2026-12-18).
 name: CI
 'on':
   push:
-    branches: [main, renovate/all-patch]
+    branches: [main, renovate/all-patch, renovate/playwright, renovate/android-build]
   pull_request:
 
 concurrency:
