@@ -9,6 +9,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## 0.6.4 - 2026-12-21
+
+### Fixed
+
+- **ci:** Playwright 1.66.1 in the viewer to match the e2e image; checks on Renovate's group branches
+
+### Dependencies
+
+- update node.js to deb5d66
+- update gradle to v9.9.4 [security]
+- update all non-major dependencies
+
 ## 0.6.3 - 2026-12-14
 
 ### Fixed
