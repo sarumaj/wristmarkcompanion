@@ -12,7 +12,7 @@ tools=16111833
 sha256=0877a1d048fe4a24efe2eff536ca4223f7adeb58648bb81909d33c446918cfa8
 # What app/android/variables.gradle compiles against, and the Android Gradle plugin's
 # build tools.
-packages=("platforms;android-36" "build-tools;35.0.0")
+packages=("platforms;android-37.0" "build-tools;36.0.0")
 
 mkdir -p "$home"
 if [[ ! -x "$home/cmdline-tools/latest/bin/sdkmanager" ]]; then
