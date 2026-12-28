@@ -118,7 +118,13 @@ jobs:
           tools/install-android-sdk.sh "$ANDROID_HOME"
           APP_VERSION="${TAG#v}" ANDROID_KEYSTORE_FILE="$keystore" tools/build-android.sh release "$RUNNER_TEMP/apk"
           apk="$RUNNER_TEMP/apk/app-release.apk"
-          signer=$("$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$apk" \
+          # The newest build-tools tools/install-android-sdk.sh installed (Renovate moves its version).
+          apksigner=$(find "$ANDROID_HOME/build-tools" -mindepth 2 -maxdepth 2 -name apksigner -type f | sort -V | tail -n 1)
+          if [ -z "$apksigner" ]; then
+            echo "::error::No apksigner in $ANDROID_HOME/build-tools (tools/install-android-sdk.sh)"
+            exit 1
+          fi
+          signer=$("$apksigner" verify --print-certs "$apk" \
             | sed -n 's/^Signer #1 certificate SHA-256 digest: //p')
           if [ "$signer" != "$CERTIFICATE_SHA256" ]; then
             echo "::error::The APK is signed by $signer, not the release key $CERTIFICATE_SHA256"
