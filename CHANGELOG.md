@@ -9,6 +9,17 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## 0.6.5 - 2026-12-28
+
+### Fixed
+
+- **android:** bump compileSdk to 37 for coordinatorlayout 1.4.0
+
+### Dependencies
+
+- update all patch dependencies to v9.2.1
+- update node.js to v26
+
 ## 0.6.4 - 2026-12-21
 
 ### Fixed
